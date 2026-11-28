@@ -1,77 +1,109 @@
-# BeastEmu
+<p align="center">
+  <img src="assets/brand/logo-horizontal.png" width="520" alt="BeastEmu · Beast Edition">
+</p>
 
-O candidato local **0.2.0-beta.1+4** integra GB, GBC e GBA. O roteiro de atualização e de importação opcional está no [guia da beta 0.2](docs/beta-0.2.md). A beta pública anterior permanece em [v0.1.1-beta.1](https://github.com/Beastpsych/BeastEmu/releases/tag/v0.1.1-beta.1).
+<p align="center">
+  <strong>Seus clássicos de Game Boy, Game Boy Color e Game Boy Advance em um só lugar.</strong><br>
+  Your Game Boy, Game Boy Color and Game Boy Advance classics, together in one place.
+</p>
 
-O proprietário confirmou dez testes manuais, incluindo FireRed, Emerald, áudio, RTC, controles, saves e testes externos. O ciclo específico de atualização pública 0.1.1 → 0.2, desinstalação e reinstalação ainda depende de execução em ambiente descartável. [Registro de validação e publicação](docs/validacao-final-0.2.md).
+<p align="center">
+  <a href="docs/windows-instalador.md"><img src="https://img.shields.io/badge/Windows-x64-24292f" alt="Windows x64"></a>
+  <a href="https://github.com/Beastpsych/BeastEmu/releases/tag/v0.2.0-beta.1"><img src="https://img.shields.io/github/v/release/Beastpsych/BeastEmu?include_prereleases&amp;label=beta&amp;color=C1121F" alt="Release mais recente, incluindo pré-releases"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-C1121F" alt="Código autoral sob MIT"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Open%20source-Contribute-24292f" alt="Projeto open-source · contribua"></a>
+  <a href="docs/desenvolvimento.md"><img src="https://img.shields.io/badge/Flutter-Dart-24292f" alt="Desenvolvido com Flutter e Dart"></a>
+</p>
 
-<img src="assets/brand/logo-horizontal.png" width="333" alt="BeastEmu · Beast Edition">
+<p align="center"><strong>Português</strong> · <a href="README_EN.md">English</a></p>
 
-Emulador de Game Boy, Game Boy Color e Game Boy Advance para Windows x64, com interface Beast Edition em português. GB/GBC usam SameBoy Libretro e GBA usa mGBA Libretro. A versão 0.2 está em preparação local.
+BeastEmu é um emulador gratuito e open-source para **Windows x64**, feito em Flutter/Dart. A interface Beast Edition reúne sua biblioteca, seus controles e seu progresso em um tema escuro com a identidade dracônica do projeto.
 
-O BeastEmu organiza a biblioteca no próprio computador e reproduz áudio estéreo via XAudio2. Cada pessoa importa os cartuchos aos quais tem acesso legítimo. A distribuição não inclui jogos ou ROMs comerciais.
+## Baixe o BeastEmu
 
-![Tela inicial do BeastEmu no Windows com a biblioteca e os consoles GB e GBC disponíveis](design/previews/inicio.png)
+**[Abrir a release oficial v0.2.0-beta.1 →](https://github.com/Beastpsych/BeastEmu/releases/tag/v0.2.0-beta.1)**
 
-[Janela estreita](design/previews/janela-estreita.png) · [Tela Sobre do aplicativo](design/previews/sobre.png)
-
-## Instalar e jogar
-
-1. Em Windows 10 ou 11 x64, execute o instalador BeastEmu. Ele cria um atalho no menu Iniciar e oferece um atalho na área de trabalho. Para usar o portátil, extraia o ZIP inteiro e abra `beastemu.exe`. Se solicitado, instale o Visual C++ v14 Redistributable x64 da Microsoft. [Guia de instalação e atualização](docs/windows-instalador.md)
-2. Em **Biblioteca → Adicionar jogos GB/GBC/GBA**, escolha arquivos próprios `.gb`, `.gbc` ou `.gba` descompactados. O aplicativo guarda uma cópia privada. Use os filtros por console, favoritos e recentes. As capas são imagens locais escolhidas por você. No GBA, Q/E acionam L/R quando livres de outros mapeamentos, e LB/RB atuam no XInput.
-3. Selecione **Jogar**. Por padrão, setas ou WASD movem o direcional, X corresponde a A, Z a B, Enter a Start e Shift a Select. Em **Configurações**, ajuste teclado, gamepad Xbox/XInput, volume, escala e filtragem.
-4. Ao terminar, use **Sair** e aguarde o encerramento da sessão para concluir a gravação.
-
-## Atalhos durante o jogo
-
-| Ação | Tecla padrão |
+| Escolha seu pacote | Como usar |
 |---|---|
-| Salvar ou carregar o slot rápido da ROM | F5 para salvar, F9 para carregar |
-| Alternar mudo | M |
-| Percorrer 1×, 2×, 3× e 4× | F8 ou botão **Acelerar** |
-| Acelerar temporariamente a 4× | Segure Tab e solte para voltar à velocidade selecionada |
-| Alternar tela cheia | F11 |
+| [Instalador Windows x64](https://github.com/Beastpsych/BeastEmu/releases/download/v0.2.0-beta.1/BeastEmu-0.2.0-beta.1%2B4-Windows-x64-Setup.exe) | Instala na sua conta, cria atalhos e atualiza a versão pública anterior. |
+| [Portátil ZIP Windows x64](https://github.com/Beastpsych/BeastEmu/releases/download/v0.2.0-beta.1/BeastEmu-0.2.0-beta.1%2B4-Windows-x64-Portable.zip) | Extraia a pasta completa e abra `beastemu.exe`. Os dados permanecem no perfil Windows. |
 
-Altere essas teclas em **Configurações → Atalhos do emulador**. A aceleração silencia o áudio e a velocidade alcançada depende do computador. Ao voltar a 1×, o aplicativo retoma o volume e o mudo escolhidos.
+A versão atual é uma **pré-release** para Windows 10/11 x64. O instalador **não possui assinatura digital Authenticode**. Instale o [Visual C++ v14 Redistributable x64 da Microsoft](https://aka.ms/vc14/vc_redist.x64.exe) se solicitado. Confira os arquivos com o [SHA256SUMS.txt oficial](https://github.com/Beastpsych/BeastEmu/releases/download/v0.2.0-beta.1/SHA256SUMS.txt).
 
-## Guardar progresso
+## Três consoles, uma biblioteca
 
-GBA usa cartuchos EEPROM, SRAM ou Flash. As funções específicas de relógio de jogos GBA ainda exigem validação por título. Os dados mGBA ficam em subdiretórios próprios e o procedimento opcional de importação do GBA Dev está no [guia 0.2](docs/beta-0.2.md).
+| Game Boy | Game Boy Color | Game Boy Advance |
+|---|---|---|
+| SameBoy Libretro | SameBoy Libretro | mGBA Libretro |
 
-Salvar pelo menu do próprio jogo grava os dados de cartucho, incluindo o relógio RTC quando disponível. Use esse recurso para continuar normalmente após reabrir. **Salvar estado** e **Carregar estado** oferecem cinco instantâneos por ROM. A interface confirma a substituição de um slot ocupado. Após restaurar um estado, guarde o progresso dessa sessão nos slots. Reabrir uma sessão normal retoma o save de cartucho protegido. [Pastas de dados e backup](docs/windows-instalador.md#atualizar-e-desinstalar)
+Importe seus arquivos próprios `.gb`, `.gbc` e `.gba`. Os pacotes incluem os núcleos e seus avisos de licença. ROMs comerciais e BIOS proprietário ficam fora da distribuição.
 
-## Dois jogadores no mesmo computador
+**Link Cable Local** está disponível em caráter experimental para **GB/GBC**. O GBA opera em modo individual.
 
-Abra **Biblioteca → Link Cable Local**, selecione as duas ROMs e escolha **Conectar**. J1 fica à esquerda e usa o teclado. Com um gamepad XInput ele pertence a J2. Com dois controles, o primeiro opera J1 e o segundo J2. O áudio vem de J1. O modo experimental conserva saves separados por ROM e posição. Mantenha a mesma posição na sessão seguinte. Save states e aceleração estão disponíveis no modo individual. A comunicação serial tem teste com ROMs sintéticas. A troca real de Pokémon ainda precisa de validação. [Roteiro da demonstração](docs/windows-portatil.md#conferir-o-link-cable-local)
+## Conheça a interface
 
-## Compilar no Windows
+<p align="center">
+  <img src="design/previews/inicio.png" width="960" alt="Captura real histórica da tela inicial Beast Edition, anterior ao suporte GBA">
+</p>
 
-GBA requer também `cores/windows/mgba_libretro.dll`, revisão `7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6`, SHA-256 `AAD5891C91611C226A864E3D308E791038C862CA7E3A06491E6AA2B11BBC792F`. [Fontes e avisos mGBA](docs/mGBA-fontes.md). As imagens abaixo e acima registram a interface da beta 0.1.
+*Captura real da interface anterior, registrada na beta 0.1. A versão 0.2 acrescenta GBA à biblioteca. Esta imagem documenta a identidade visual existente.*
 
-Use Flutter 3.47.9 (Dart 3.13.7), Visual Studio com a carga **Desenvolvimento para desktop com C++** e Windows SDK. Rode os comandos na raiz do repositório.
+<details>
+<summary>Ver janela compacta e tela Sobre</summary>
 
-```powershell
-flutter doctor -v
-flutter pub get
-flutter analyze
-flutter build windows
-```
+<p align="center">
+  <img src="design/previews/janela-estreita.png" width="560" alt="Captura real histórica da interface em uma janela estreita">
+</p>
 
-Para executar jogos e os testes de integração, coloque a DLL SameBoy x64 validada em `cores/windows/sameboy_libretro.dll`. Ela pode ser extraída do portátil correspondente. O hash SHA-256 exigido é `491aaf9074ef2f1cf641d87b3b17f44d488e648d111cd48825072d95916d7d7b`. A revisão do núcleo é `90e2899`. Uma recompilação pode gerar outro binário e exige revalidação antes de mudar o hash. [Código do núcleo](https://github.com/libretro/SameBoy/tree/90e2899)
+*Janela estreita da interface anterior.*
 
-```powershell
-dart run tool/package_windows.dart
-$env:BEASTEMU_TEST_PACKAGE = (Resolve-Path -LiteralPath (Read-Host 'Pasta gerada pelo empacotador')).Path
-flutter test --concurrency=1
-```
+<p align="center">
+  <img src="design/previews/sobre.png" width="760" alt="Captura real histórica da tela Sobre do BeastEmu">
+</p>
 
-O portátil inclui os auxiliares compilados. A geração opcional do instalador requer PowerShell 7 e Inno Setup 7 x64. [Comandos do instalador](docs/windows-instalador.md#reproduzir-o-instalador)
+*Tela Sobre da interface anterior. A versão exibida pertence ao registro histórico.*
 
-## Compatibilidade, créditos e relatos de erro
+</details>
 
-A distribuição tem como alvo Windows x64 e controles XInput. O portátil usa o perfil da conta para a biblioteca e os saves. Ao trocar de computador, faça backup também dos dados da conta. O instalador está sem assinatura Authenticode e o Windows SmartScreen pode exibir um aviso. Confira a origem e compare o SHA-256 do arquivo com o da distribuição. O proprietário confirmou o ciclo de instalação, atualização, desinstalação e reinstalação no Windows. As notas da beta descrevem as limitações. O roteiro de validação está na [auditoria de publicação](docs/auditoria-publicacao.md). [Notas da beta](docs/release-beta.md) · [Histórico de alterações](CHANGELOG.md)
+## Feito para jogar do seu jeito
 
-Ao relatar um problema, informe a versão exibida no BeastEmu, a versão do Windows, se usou o instalador ou o portátil, o modo de jogo e os passos para reproduzir. Descreva o resultado observado e o esperado. Para problemas de áudio ou controle, identifique o dispositivo. Prefira reproduzir com as ROMs sintéticas. Remova caminhos pessoais das mensagens e capturas e mantenha ROMs, saves e configurações privadas fora do relato. [Como contribuir](CONTRIBUTING.md)
+| Recurso | No BeastEmu |
+|---|---|
+| Sua coleção | Biblioteca unificada, filtros por console, favoritos, recentes e capas locais escolhidas por você. |
+| Seu progresso | Saves normais de cartucho, cinco slots manuais e um estado rápido por ROM. GBA inclui EEPROM, SRAM e Flash. |
+| Seus controles | Teclado remapeável e gamepads Xbox/XInput, com direcional, analógico esquerdo e L/R do GBA. |
+| Seu ritmo | Aceleração de 1× a 4×, com 4× temporário ao segurar Tab. O desempenho depende da máquina e do jogo. |
+| Sua tela e áudio | Proporção preservada, escala e filtragem configuráveis, tela cheia, áudio estéreo, volume e mudo. |
+| Seus atalhos | F5/F9 para estado rápido, F8 para velocidade, Tab para 4× temporário, M para mudo e F11 para tela cheia. Tudo configurável. |
 
-## Licença
+Depois de carregar um estado, o save normal do cartucho fica protegido até reabrir a sessão. Guarde os avanços dessa sessão nos slots ou no estado rápido. A aceleração silencia o áudio temporariamente e restaura o volume escolhido ao voltar a 1×. [Entenda os saves e as pastas de dados](docs/beta-0.2.md).
 
-O código autoral do BeastEmu sobre o qual Beast detém os direitos é distribuído sob a licença MIT. Copyright (c) 2026 Beast. Ao redistribuir cópias ou partes substanciais, inclua o aviso de copyright e o texto da licença. SameBoy, Libretro, Flutter, Dart, fontes, ícones e demais componentes de terceiros seguem suas próprias licenças. A identidade visual pode acompanhar versões oficiais inalteradas com os avisos preservados. [Política da marca](MARCA.md) · [Origem das artes](design/README.md) · [Licença MIT do BeastEmu](LICENSE) · [Créditos e atribuições](docs/terceiros.md)
+## Comece em quatro passos
+
+1. **Baixe** o instalador ou o portátil na release oficial.
+2. **Instale ou extraia** o ZIP inteiro e abra o BeastEmu.
+3. **Importe seus próprios jogos** em Biblioteca → Adicionar jogos GB/GBC/GBA.
+4. **Clique em Jogar.** Setas/WASD movem, X é A, Z é B, Enter é Start e Shift é Select. No GBA, Q/E acionam L/R quando livres de conflitos e LB/RB atuam no XInput.
+
+Ajuste controles, atalhos, volume e imagem em **Configurações**. Ao terminar, use **Sair** e aguarde o fechamento da sessão.
+
+O proprietário confirmou testes manuais com GB/GBC/GBA, FireRed e Emerald, áudio, RTC, saves, controles e testes externos, além do ciclo de atualização 0.1.1 → 0.2. Esses resultados referem-se aos testes informados. A compatibilidade de outras ROMs e revisões deve ser verificada por jogo.
+
+## Desenvolva com a gente
+
+O projeto usa Flutter/Dart e auxiliares nativos Windows. Para compilar, você precisa de Flutter, Visual Studio com C++ e Windows SDK, além das DLLs dos núcleos nas revisões validadas. [Preparar o ambiente e compilar](docs/desenvolvimento.md).
+
+Leia [CONTRIBUTING.md](CONTRIBUTING.md), procure uma [Issue existente](https://github.com/Beastpsych/BeastEmu/issues) ou abra um relato com a versão, o console e os passos para reproduzir. Sugestões e contribuições podem ser em português ou inglês. Preserve os dados pessoais ao compartilhar capturas e logs.
+
+| Explore o projeto | Referência |
+|---|---|
+| Instalação e atualização | [Guia Windows](docs/windows-instalador.md) · [Beta 0.2 e importação opcional do GBA Dev](docs/beta-0.2.md) |
+| O que mudou | [CHANGELOG](CHANGELOG.md) · [Notas da versão 0.2](docs/release-0.2.md) |
+| Código e identidade | [MIT do código autoral](LICENSE) · [Política da marca](MARCA.md) |
+| Núcleos e dependências | [Créditos](docs/terceiros.md) · [Fontes mGBA](docs/mGBA-fontes.md) |
+
+<p align="center">
+  <img src="assets/brand/symbol.png" width="64" alt="Símbolo BeastEmu">
+  <br><strong>BeastEmu · Beast Edition</strong><br>
+  Conheça o projeto, conte o que encontrou e, se gostar, deixe uma estrela.
+</p>
