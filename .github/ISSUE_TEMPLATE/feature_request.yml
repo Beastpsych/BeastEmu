@@ -1,0 +1,42 @@
+name: "Sugestão / Feature request"
+description: "Proponha uma melhoria / Suggest an improvement."
+title: "[Sugestão] "
+body:
+  - type: markdown
+    attributes:
+      value: "Não compartilhe ROMs comerciais, saves pessoais ou informações sensíveis. / Do not share commercial ROMs, personal saves or sensitive information."
+  - type: input
+    id: version
+    attributes:
+      label: "Versão do BeastEmu / BeastEmu version"
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows utilizado / Windows version"
+  - type: dropdown
+    id: console
+    attributes:
+      label: "Console / Contexto"
+      options:
+        - Game Boy
+        - Game Boy Color
+        - Game Boy Advance
+        - Link Cable Local GB/GBC
+        - Biblioteca ou interface / Library or interface
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Situação e passos atuais / Current situation and steps"
+      description: "Qual problema você quer resolver? / What problem would this solve?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Melhoria e resultado esperado / Proposed improvement and expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternativas ou contexto / Alternatives or context"

@@ -1,0 +1,57 @@
+name: "Bug / Relatar problema"
+description: "Informe uma falha reproduzível / Report a reproducible problem."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Não anexe ROMs comerciais, BIOS proprietário, saves pessoais ou informações sensíveis. Remova nomes e caminhos pessoais dos logs. Do not attach commercial ROMs, proprietary BIOS, personal saves or sensitive information."
+  - type: input
+    id: version
+    attributes:
+      label: "Versão do BeastEmu / BeastEmu version"
+      placeholder: "0.2.0-beta.1+4 · instalador ou portátil / installer or portable"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows"
+      placeholder: "Windows 10/11 x64, versão/build"
+    validations:
+      required: true
+  - type: dropdown
+    id: console
+    attributes:
+      label: "Console / Contexto"
+      options:
+        - Game Boy
+        - Game Boy Color
+        - Game Boy Advance
+        - Link Cable Local GB/GBC
+        - Biblioteca ou interface / Library or interface
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Passos para reproduzir / Steps to reproduce"
+      description: "Inclua configurações relevantes e o modelo do dispositivo se envolver áudio ou controles. / Include relevant settings and the device model for audio or controller issues."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Resultado esperado / Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: "Resultado observado / Observed result"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Capturas ou logs revisados / Sanitized screenshots or logs"
+      description: "Opcional. Confira se não há dados pessoais antes de enviar. / Optional. Check for personal information before submitting."
